@@ -1,0 +1,30 @@
+{
+  "name": "starter-classic-set",
+  "brickSystem": "classic",
+  "notes": "Starter classic 8.0 mm brick inventory template. Replace counts and colors after checking your own brick photos or parts list. Use null or \"plenty\" for abundant common pieces.",
+  "parts": [
+    { "type": "brick", "size": [2, 4], "h": 3, "color": "red", "count": "plenty" },
+    { "type": "brick", "size": [2, 4], "h": 3, "color": "white", "count": "plenty" },
+    { "type": "brick", "size": [2, 4], "h": 3, "color": "blue", "count": 24 },
+    { "type": "brick", "size": [2, 4], "h": 3, "color": "yellow", "count": 24 },
+    { "type": "brick", "size": [2, 4], "h": 3, "color": "black", "count": 20 },
+    { "type": "brick", "size": [2, 2], "h": 3, "color": "red", "count": 24 },
+    { "type": "brick", "size": [2, 2], "h": 3, "color": "white", "count": 24 },
+    { "type": "brick", "size": [2, 2], "h": 3, "color": "gray", "count": 20 },
+    { "type": "brick", "size": [1, 2], "h": 3, "color": "white", "count": 24 },
+    { "type": "brick", "size": [1, 2], "h": 3, "color": "black", "count": 16 },
+    { "type": "brick", "size": [1, 4], "h": 3, "color": "red", "count": 16 },
+    { "type": "brick", "size": [2, 6], "h": 3, "color": "red", "count": 8 },
+    { "type": "plate", "size": [2, 6], "h": 1, "color": "gray", "count": null },
+    { "type": "plate", "size": [2, 4], "h": 1, "color": "white", "count": 24 },
+    { "type": "plate", "size": [2, 4], "h": 1, "color": "gray", "count": 24 },
+    { "type": "plate", "size": [1, 2], "h": 1, "color": "black", "count": 20 },
+    { "type": "plate", "size": [1, 2], "h": 1, "color": "tan", "count": 16 },
+    { "type": "tile", "size": [1, 2], "h": 1, "color": "black", "count": 12 },
+    { "type": "tile", "size": [2, 2], "h": 1, "color": "white", "count": 12 },
+    { "type": "slope", "size": [2, 2], "h": 3, "color": "yellow", "count": 12 },
+    { "type": "slope", "size": [1, 2], "h": 3, "color": "red", "count": 12 },
+    { "type": "slope", "size": [2, 3], "h": 3, "color": "blue", "count": 8 },
+    { "type": "round", "size": [1, 1], "h": 1, "color": "yellow", "count": 12 }
+  ]
+}
